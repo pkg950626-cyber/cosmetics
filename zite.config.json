@@ -3,5 +3,11 @@
   "project": {
     "name": "Cosmetics",
     "basePublicIdentifier": "16d7bc3e0b97372d"
+  },
+  "integrations": {
+    "github": {
+      "type": "github",
+      "connectionId": "svc_592142"
+    }
   }
 }
