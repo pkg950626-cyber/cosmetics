@@ -1,6 +1,6 @@
 import { createFileRoute, Link, Outlet, redirect, useRouterState } from '@tanstack/react-router';
 import { useMutation, useQueryClient, useSuspenseQuery } from '@tanstack/react-query';
-import { BarChart3, Package, FolderTree, ShoppingCart, Users, ShieldCheck, CreditCard, Truck, TicketPercent, Star, LifeBuoy, Settings, History, Bell, Store, Menu, Lock } from 'lucide-react';
+import { BarChart3, Package, FolderTree, ShoppingCart, Users, ShieldCheck, CreditCard, Truck, TicketPercent, Star, LifeBuoy, Settings, History, Bell, Store, Menu, Lock , MonitorSmartphone } from 'lucide-react';
 import { useState } from 'react';
 import { loginHref } from 'zitejs/start';
 import { Popover, PopoverContent, PopoverTrigger } from '@project/components/ui/popover';
@@ -38,7 +38,7 @@ const NAV: { to: string; label: string; icon: typeof Package; perm: Permission }
   { to: '/admin/payments', label: 'Payment Methods', icon: CreditCard, perm: 'payments' }, { to: '/admin/shipping', label: 'Shipping', icon: Truck, perm: 'shipping' },
   { to: '/admin/coupons', label: 'Coupons', icon: TicketPercent, perm: 'coupons' }, { to: '/admin/reviews', label: 'Reviews', icon: Star, perm: 'reviews' },
   { to: '/admin/support', label: 'Support', icon: LifeBuoy, perm: 'support' }, { to: '/admin/settings', label: 'Settings', icon: Settings, perm: 'settings' },
-  { to: '/admin/activity', label: 'Activity Log', icon: History, perm: 'activity' },
+  { to: '/admin/activity', label: 'Activity Log', icon: History, perm: 'activity' }, { to: '/admin/preview', label: 'Live Preview', icon: MonitorSmartphone, perm: 'dashboard' },
 ];
 
 function Nav({ onNavigate }: { onNavigate?: () => void }) {

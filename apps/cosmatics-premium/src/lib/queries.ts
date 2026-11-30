@@ -4,7 +4,7 @@ import { getSiteData, listProducts, getProduct, getProductsByIds } from './store
 import { getMe, toggleWishlist } from './account.functions';
 import { loginWithRedirect } from 'zitejs/auth';
 
-export const siteQuery = queryOptions({ queryKey: ['site'], queryFn: () => getSiteData(), staleTime: 60_000 });
+export const siteQuery = queryOptions({ queryKey: ['site'], queryFn: () => getSiteData(), staleTime: 5_000 });
 export const meQuery = queryOptions({ queryKey: ['profiles', 'me'], queryFn: () => getMe() });
 
 export type ListParams = Parameters<typeof listProducts>[0]['data'];

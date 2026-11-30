@@ -28,7 +28,7 @@ export const DEFAULT_SETTINGS = {
     currency: 'PKR', currencySymbol: 'Rs', timezone: 'Asia/Karachi', language: 'English', country: 'Pakistan',
   },
   design: {
-    accentHsl: '39 48% 56%', announcement: 'Complimentary gift wrapping on every order',
+    accentHsl: '142 76% 36%', announcement: 'Complimentary gift wrapping on every order',
     heroEyebrow: 'The Signature Collection', heroTitle: 'Beauty, refined to its essence',
     heroSubtitle: 'Discover luxurious makeup, skincare and fragrance curated for your everyday ritual.',
     heroCta: 'Shop the collection', heroImage: '',

@@ -24,7 +24,7 @@ function StoreLayout() {
   const { settings } = useSite();
   return (
     <div className="flex min-h-screen flex-col">
-      <style>{`:root{--accent:${settings.design.accentHsl};--ring:${settings.design.accentHsl}}`}</style>
+      <style>{`:root{--primary:${settings.design.accentHsl};--accent:${settings.design.accentHsl};--ring:${settings.design.accentHsl}}`}</style>
       <Header />
       <main className="flex-1"><Outlet /></main>
       <Footer />

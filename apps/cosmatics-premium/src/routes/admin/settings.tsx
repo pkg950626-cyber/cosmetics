@@ -55,7 +55,7 @@ function Settings() {
         </div></Card></TabsContent>
         <TabsContent value="design"><div className="space-y-6">
           <Card title="Brand & header"><div className="grid gap-4 md:grid-cols-2">
-            <Field label="Accent colour" hint="Gold by default"><div className="flex gap-2"><Input type="color" className="w-16 p-1" value={hslToHex(s.design.accentHsl)} onChange={e => set('design.accentHsl', hexToHsl(e.target.value))} /><Input value={s.design.accentHsl} onChange={e => set('design.accentHsl', e.target.value)} /></div></Field>
+            <Field label="Accent colour" hint="Emerald green (#16A34A) by default — used for buttons, links and highlights"><div className="flex gap-2"><Input type="color" className="w-16 p-1" value={hslToHex(s.design.accentHsl)} onChange={e => set('design.accentHsl', hexToHsl(e.target.value))} /><Input value={s.design.accentHsl} onChange={e => set('design.accentHsl', e.target.value)} /></div></Field>
             {T({ p: "design.announcement", label: "Announcement bar", hint: "Leave empty to hide" })}{T({ p: "design.footerText", label: "Footer text" })}
           </div></Card>
           <Card title="Homepage hero"><div className="grid gap-4 md:grid-cols-2">{T({ p: "design.heroEyebrow", label: "Eyebrow" })}{T({ p: "design.heroTitle", label: "Headline" })}{T({ p: "design.heroSubtitle", label: "Sub-headline", area: true })}<div className="space-y-4">{T({ p: "design.heroCta", label: "Button text" })}{Img({ p: "design.heroImage", label: "Hero image (optional — replaces the default)" })}</div></div></Card>
@@ -105,7 +105,7 @@ function hexToHsl(hex: string) {
   return `${Math.round(h * 360)} ${Math.round(s * 100)}% ${Math.round(l * 100)}%`;
 }
 function hslToHex(hsl: string) {
-  const [h, s, l] = hsl.replace(/%/g, '').split(/\s+/).map(Number); if ([h, s, l].some(isNaN)) return '#c9a25b';
+  const [h, s, l] = hsl.replace(/%/g, '').split(/\s+/).map(Number); if ([h, s, l].some(isNaN)) return '#16a34a';
   const a = (s / 100) * Math.min(l / 100, 1 - l / 100);
   const f = (n: number) => { const k = (n + h / 30) % 12; const c = l / 100 - a * Math.max(Math.min(k - 3, 9 - k, 1), -1); return Math.round(255 * c).toString(16).padStart(2, '0'); };
   return `#${f(0)}${f(8)}${f(4)}`;
